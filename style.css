@@ -1,0 +1,292 @@
+:root{
+  --primary:#2e7d32;
+  --dark:#222;
+  --light:#fff;
+  --shadow:0 8px 25px rgba(0,0,0,.1);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  background:#f7f7f7;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 7%;
+  background:#fff;
+  box-shadow:var(--shadow);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-weight:700;
+  color:var(--primary);
+  text-decoration:none;
+}
+
+.navbar a{
+  margin-left:1.5rem;
+  text-decoration:none;
+  color:#333;
+}
+
+#menu-btn{
+  display:none;
+}
+
+/* HERO */
+.hero{
+  height:80vh;
+  background:url("beranda-kios-pangan-mandiri.jpeg") center/cover no-repeat;
+}
+
+.hero-overlay{
+  background:rgba(0,0,0,.5);
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+  text-align:center;
+}
+
+.btn-primary{
+  margin-top:1rem;
+  padding:.8rem 2rem;
+  background:var(--primary);
+  color:#fff;
+  border-radius:30px;
+  text-decoration:none;
+}
+
+/* ABOUT */
+.about-container{
+  display:flex;
+  gap:2rem;
+  padding:4rem 7%;
+}
+
+.about img{
+  width:40%;
+  border-radius:15px;
+}
+
+/* PRODUCTS */
+.section-title{
+  text-align:center;
+  margin:3rem 0;
+  font-size:2rem;
+}
+
+.category{
+  text-align:center;
+  margin-bottom:2rem;
+}
+
+.category button{
+  padding:.5rem 1.2rem;
+  margin:.3rem;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.category .active{
+  background:var(--primary);
+  color:#fff;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:2rem;
+  padding:0 7% 4rem;
+}
+
+.product-card{
+  background:#fff;
+  border-radius:15px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  transition:.3s;
+}
+
+.product-card:hover{
+  transform:translateY(-8px);
+}
+
+.product-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.product-card h3,
+.product-card p,
+.price{
+  padding:0 1rem;
+}
+
+.price{
+  margin:1rem 0;
+}
+
+.current{
+  color:var(--primary);
+  font-weight:700;
+}
+
+.old{
+  text-decoration:line-through;
+  margin-left:.5rem;
+}
+
+.btn-order{
+  margin:1rem;
+  padding:.7rem;
+  width:calc(100% - 2rem);
+  border:none;
+  background:var(--primary);
+  color:#fff;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+/* POPUP */
+.popup{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.6);
+}
+
+.popup-content{
+  background:#fff;
+  padding:2rem;
+  max-width:400px;
+  margin:10% auto;
+  border-radius:15px;
+  text-align:center;
+}
+
+.btn-cancel{
+  background:#ccc;
+  margin-top:10px;
+  padding:.6rem 1.5rem;
+  border:none;
+  border-radius:20px;
+}
+
+/* FOOTER */
+.footer{
+  background:#222;
+  color:#fff;
+  text-align:center;
+  padding:1rem;
+}
+.footer {
+    background: #f5f2ee;
+    padding: 60px 10% 30px;
+    text-align: center;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-box h3 {
+    margin: 15px 0 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #777;
+}
+
+/* ICON BULAT */
+.footer-icon {
+    width: 55px;
+    height: 55px;
+    background: #6b5b4b;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+/* SOCIAL */
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-social a {
+    width: 45px;
+    height: 45px;
+    background: #6b5b4b;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    background: #2e7d32;
+}
+
+/* GARIS */
+.footer hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+/* CREDIT */
+.footer-credit {
+    font-size: 14px;
+    color: #555;
+}
+
+.footer-credit span {
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .about-container{
+    flex-direction:column;
+  }
+  .about img{
+    width:100%;
+
+
+  }
+}

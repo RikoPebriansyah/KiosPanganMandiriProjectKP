@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kios Pangan Mandiri</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo-kios-pangan-mandiri.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <a href="#" class="logo">
+        <i class="fas fa-store"></i> Kios Pangan Mandiri
+    </a>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#products">Katalog</a>
+    </nav>
+
+    <i class="fas fa-bars" id="menu-btn"></i>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+    <div class="hero-overlay">
+        <h1>Pangan Terjangkau untuk Semua</h1>
+        <p>Menjaga stabilitas harga dan ketahanan pangan</p>
+        <a href="#products" class="btn-primary">Lihat Produk</a>
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+    <div class="about-container">
+        <img src="beranda-kios-pangan-mandiri.jpeg" alt="Kios Pangan Mandiri">
+        <div class="about-text">
+            <h2>Tentang Kami</h2>
+            <p>
+
+                Kios Pangan Mandiri yang berada di Dinas Ketahanan Pangan Provinsi Kalimantan Barat merupakan program pemerintah daerah yang bertujuan menyediakan bahan pangan pokok bagi masyarakat dengan harga terjangkau sekaligus menjaga stabilitas pasokan dan harga pangan.
+                Kios ini menjual komoditas strategis seperti beras, gula, minyak goreng, dan kebutuhan pokok lainnya yang dipasok langsung melalui jalur pemerintah atau distributor resmi,
+                sehingga harganya relatif lebih murah dibandingkan pasar umum. Keberadaan Kios Pangan Mandiri juga berperan sebagai instrumen pengendalian inflasi daerah, terutama saat terjadi kenaikan harga pangan, serta mendukung upaya penguatan ketahanan pangan dan perlindungan daya beli masyarakat di Provinsi Kalimantan Barat.
+
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="products" id="products">
+    <h2 class="section-title">Katalog Produk</h2>
+
+
+    <!-- GRID PRODUK -->
+    <div class="product-grid">
+
+        <div class="product-card" data-category="protein">
+            <img src="telur.jpg" alt="Telur Ayam">
+            <h3>Telur Ayam 1 Kg</h3>
+            <p>Telur ayam segar berkualitas.</p>
+            <div class="price">
+                <span class="current">Rp 28.000</span>
+                <span class="old">Rp 33.000</span>
+            </div>
+            <button class="btn-order" onclick="openPopup('Telur Ayam 1 Kg')">Pesan</button>
+        </div>
+
+        <div class="product-card" data-category="gula">
+            <img src="gulavit.jpg" alt="Gula Vit">
+            <h3>Gula Vit 1 Kg</h3>
+            <p>Gula kristal putih dari tebu pilihan.</p>
+            <div class="price">
+                <span class="current">Rp 18.000</span>
+            </div>
+            <button class="btn-order" onclick="openPopup('Gula Vit 1 Kg')">Pesan</button>
+        </div>
+
+        <div class="product-card" data-category="minyak">
+            <img src="minyakkita.jpg" alt="Minyak Kita">
+            <h3>Minyak Kita 1 Liter</h3>
+            <p>Minyak goreng subsidi pemerintah.</p>
+            <div class="price">
+                <span class="current">Rp 17.000</span>
+            </div>
+            <button class="btn-order" onclick="openPopup('Minyak Kita 1 Liter')">Pesan</button>
+        </div>
+
+        <div class="product-card" data-category="beras">
+            <img src="beraslokal.jpeg" alt="Beras Kampung">
+            <h3>Beras Kampung 5 Kg</h3>
+            <p>Beras lokal Sambas, pulen dan putih.</p>
+            <div class="price">
+                <span class="current">Rp 68.000</span>
+            </div>
+            <button class="btn-order" onclick="openPopup('Beras Kampung 5 Kg')">Pesan</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- GRID PRODUK -->
+<div class="product-grid">
+
+    <div class="product-card" data-category="Gula">
+        <img src="gulatimbang.jpeg" alt="Gula Timbang">
+        <h3>Gula Timbang 1Kg</h3>
+        <p>Gula Timbang Kios</p>
+        <div class="price">
+            <span class="current">Rp 17.000</span>
+            <span class="old">Rp 18.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Gula Timbang 1 Kg')">Pesan</button>
+    </div>
+
+    <div class="product-card" data-category="gula">
+        <img src="kebuntebumas.jpg" alt="Gula KTM">
+        <h3>Gula KTM</h3>
+        <p>Gula kristal dari kebun tebu mas.</p>
+        <div class="price">
+            <span class="current">Rp 18.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Gula KTM 1 Kg')">Pesan</button>
+    </div>
+
+    <div class="product-card" data-category="Tepung">
+        <img src="tepungsegitigabiru.jpg" alt="Tepung">
+        <h3>Tepung SegitigaBiru</h3>
+        <p>Tepung serba guna</p>
+        <div class="price">
+            <span class="current">Rp 12.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Tepung 1')">Pesan</button>
+    </div>
+
+    <div class="product-card" data-category="protein">
+        <img src="telurasin.jpeg" alt="Telurasin">
+        <h3>Telur Asin </h3>
+        <p>Telur Asin, Asli telur bebek</p>
+        <div class="price">
+            <span class="current">Rp 10.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Telur Asin')">Pesan</button>
+    </div>
+</div>
+
+<div class="product-grid">
+
+    <div class="product-card" data-category="beras">
+        <img src="sphp.jpg" alt="Beras Sphp">
+        <h3>Beras SPHP 5Kg</h3>
+        <p> Beras SPHP adalah beras program pemerintah yang disalurkan melalui Stabilisasi Pasokan dan Harga Pangan.</p>
+        <div class="price">
+            <span class="current">Rp 63.000</span>
+            <span class="old">Rp 65.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Beras SPHP 5Kg')">Pesan</button>
+    </div>
+
+    <div class="product-card" data-category="Beras">
+        <img src="rajaplatinum.jpg" alt="Beras Raja Platinum">
+        <h3> Beras Raja Platinum 5Kg </h3>
+        <p>Beras Raja Platinum adalah beras premium dengan kualitas tinggi yang dikenal memiliki butiran utuh, bersih, dan berwarna putih cerah.</p>
+        <div class="price">
+            <span class="current">Rp 78.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Beras Raja Platinum 5 Kg')">Pesan</button>
+    </div>
+
+    <div class="product-card" data-category="Beras">
+        <img src="beraslimasaja.jpg" alt="Beras 5 Saja">
+        <h3> Beras 5Saja 5Kg </h3>
+        <p>Beras berkualitas untuk konsumsi sehari-hari</p>
+        <div class="price">
+            <span class="current">Rp 78.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Beras 5Saja 5 Kg')">Pesan</button>
+    </div>
+
+    <div class="product-card" data-category="protein">
+        <img src="dagingayam.jpg" alt="Daging Ayam">
+        <h3> Daging Ayam </h3>
+        <p> 1 Ekor Daging ayam beku </p>
+        <div class="price">
+            <span class="current">Rp 33.000</span>
+        </div>
+        <button class="btn-order" onclick="openPopup('Daging Ayam 1 ekor')">Pesan</button>
+    </div>
+
+</div>
+
+<!-- ===== POPUP ORDER ===== -->
+<div id="orderPopup" class="popup">
+    <div class="popup-content">
+        <h3>Konfirmasi Pesanan</h3>
+        <p id="popupProduct"></p>
+        <button onclick="sendWA()" class="btn-order">Lanjut ke WhatsApp</button>
+        <button onclick="closePopup()" class="btn-cancel">Batal</button>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <div class="footer-icon"><i class="fas fa-map"></i></div>
+            <h3>Address</h3>
+            <p>
+                Dinas Ketahanan Pangan Provinsi Kalimantan Barat,<br>
+                Bangka Belitung Laut,<br>
+                Kec. Pontianak Tenggara,<br>
+                Kota Pontianak,<br>
+                Kalimantan Barat 78111
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <div class="footer-icon"><i class="fas fa-phone"></i></div>
+            <h3>Phone</h3>
+            <p>+62 8595-2705-5144</p>
+        </div>
+
+        <div class="footer-box">
+            <div class="footer-icon"><i class="fas fa-envelope"></i></div>
+            <h3>Email</h3>
+            <p>disketpangan@kalbarprov.go.id</p>
+        </div>
+
+        <div class="footer-box">
+            <div class="footer-icon"><i class="fas fa-clock"></i></div>
+            <h3>JAM BUKA</h3>
+            <p>SENIN - JUMAT: 07.30 - 15.00</p>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL ICON -->
+    <div class="footer-social">
+        <a href="https://www.instagram.com/disket_pangan_kalbar?igsh=MzRlODBiNWFlZA=="><i class="fab fa-instagram"></i></a>
+        <a href="https://api.whatsapp.com/send/?phone=6289527055144&text&type=phone_number&app_absent=0"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <hr>
+
+    <p class="footer-credit">
+        Created By <span>Riko Pebriansyah</span> | All Right Reserved!
+    </p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
